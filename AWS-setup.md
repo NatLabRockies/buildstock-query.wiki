@@ -1,7 +1,7 @@
 # Install AWS CLI v2
 These instructions are copied over from: https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html
 
-## MAC
+## Mac
 
 1. Download the installation package: https://awscli.amazonaws.com/AWSCLIV2.pkg
 2. If you don't already have Admin right, run the tool to get admin right, or have IT perform the next step.
