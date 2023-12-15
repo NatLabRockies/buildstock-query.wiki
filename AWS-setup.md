@@ -55,4 +55,7 @@ Everytime you want to use tools that require AWS access, go to a terminal and ru
 This will pop open a browser window asking for authorization. Once you authorize, all tools and software in your computer will get access to the AWS resources for a limited period of time (typically 8 - 12 hours). If you get errors saying your tokens have expired, you will need to run the command again to get new set of AWS tokens.
 
 ## With ACCESS KEYS
+If you have the AWS ACCESS KEY ID and SECRET ACCESS KEY, you can simply run `aws configure` and put in the keys to complete the setup.
+
+<img width="284" alt="image" src="https://github.com/NREL/buildstock-query/assets/12487392/fa806972-3692-4b5e-b491-c464fe86e217">
 
