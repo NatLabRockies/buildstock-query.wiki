@@ -57,5 +57,7 @@ This will pop open a browser window asking for authorization. Once you authorize
 ## With ACCESS KEYS
 If you have the AWS ACCESS KEY ID and SECRET ACCESS KEY, you can simply run `aws configure` and put in the keys to complete the setup.
 
-<img width="284" alt="image" src="https://github.com/NREL/buildstock-query/assets/12487392/fa806972-3692-4b5e-b491-c464fe86e217">
+<img width="460" alt="image" src="https://github.com/NREL/buildstock-query/assets/12487392/341344f2-718d-4907-b2b7-0b4a0426896d">
 
+### Using the credential
+You don't need to run anything to be able to use the credentials setup using ACCESS KEY and SECRET ACCESS KEY - the software and tools using AWS will find it automatically.
