@@ -42,7 +42,7 @@ Enter `us-west-2` for region name (or any other region your data/services is in)
 
 Enter `json` for default output format.
 
-Enter "default" for profile name. At least one of your profile needs to be named default. 
+Enter `default` for profile name. At least one of your profile needs to be named `default`. 
 
 This completes the SSO setup. If you want to configure other accounts and roles, please repeat the process but use a different account and role.
 
