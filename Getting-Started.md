@@ -1,10 +1,6 @@
 # Setup AWS credentials
 
-1. Install the AWS CLI version 2
-
-Configure the AWS CLI. (Don’t type the $ in the example.)
-
-You may need to change the Athena Engine version for your query workgroup to v2 or v3.
+If you haven't already, please [setup your AWS credentials](https://github.com/NREL/buildstock-query/wiki/AWS-setup) before proceeding. 
 
 # Get started
 
