@@ -25,7 +25,7 @@ If you are at NREL, you should be using SSO. To configure the AWS credentials wh
 
 3. It might present you with list of accounts, as shown in screenshot below:
 
-<img width="540" alt="image" src="https://github.com/NREL/buildstock-query/assets/12487392/d0bf5edf-f518-4e7b-8cb4-09051ae5ceef">
+<img width="955" alt="image" src="https://github.com/NREL/buildstock-query/assets/12487392/8760aabb-8229-418a-a783-8440ed8698fa">
 
 Select the account you want to setup first. You will need to repeat the entire process and select a different account at this step to setup the credentials for all of your accounts (if you want to do that).
 
@@ -36,7 +36,6 @@ Select the account you want to setup first. You will need to repeat the entire p
 Select the role you want to setup SSO for, and hit enter. Typically, you would want to setup SSO for developer roles.
 
 5. It will ask for few more settings:
-<img width="610" alt="image" src="https://github.com/NREL/buildstock-query/assets/12487392/83a8619d-399d-4cce-9fca-40059ec3fc70">
 
 Enter `us-west-2` for region name (or any other region your data/services is in)
 
