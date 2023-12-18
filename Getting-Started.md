@@ -69,19 +69,19 @@ All buildings are verified to have the same number of (35040) timeseries rows.
 The report is generated using [get_success_report](https://nrel.github.io/buildstock-query/report_query.html#buildstock_query.report_query.BuildStockReport.get_success_report) function. The various columns have the following meaning:
 
 ```
+fail: Number of buildings for which the simulation failed.
 unapplicable: Number of buildings to which the upgrade didn't apply.
-success: The number of buildings which completed simulation successfully. No simulation is run for unapplicable buildings.
+success: The number of buildings for which the upgrade applied and simulation completed successfully. No simulation is run for unapplicable buildings.
 sum: Sum of the first three columns.
 applied %: Success / Sum * 100 %.
-no-chng : Number of successful simulation that didn't have any change in values for any enduses.
+no-chng: Number of successful simulation that didn't have any change in values for any enduses.
 bad-chng: Number of successful simulation that had bad changes. It's considered a bad change if none of the fuel has any reduction in energy consumption, and at least one fuel has an increase in energy consumption.
-ok-chng:| Count of successful simulation that are neither no-chng nor bad-chng.
-true-bad-chng: Count of only those bad changes in which neither of the umnet cooling/heating hours decreased. In other words, the increase in energy consumption in one of the fuel type (often electricity - for electrification upgrades) didn't result in improvement of cooling/heating umnet hours.
+ok-chng: Count of successful simulation that are neither no-chng nor bad-chng.
+true-bad-chng: Count of only those bad changes in which neither of the umnet cooling/heating hours decreased. In other words, the increase in energy consumption in one of the fuel type (often electricity - for electrification upgrades) didn't result in improvement of cooling/heating umnet hours. Only works when unmet hours are available. 
 true-ok-chng: Adjustment of ok-chng after using true-bad-chng instead of bad-chng
-null: Included for testing/integrity-checking purpose. It refers to number of buildings that are
-are neither no-chng, not bad-chng nor ok-chng. It should always be zero.
+null: Included for testing/integrity-checking purpose. It refers to number of buildings that are are neither no-chng, not bad-chng nor ok-chng. It should always be zero.
 any: Sum of the no-chng + bad-chng + ok-chng. Refers to any change (including no-change).
-x-chng %: The percentage form of the change calculated by using success count as the base.
+x-chng: The percentage form of the change calculated by using success count as the base.
 ```
 
 In addition, the initialization function also [checks the integrity](https://nrel.github.io/buildstock-query/report_query.html#buildstock_query.report_query.BuildStockReport.check_ts_bs_integrity) of timeseries and baseline table. Namely,
