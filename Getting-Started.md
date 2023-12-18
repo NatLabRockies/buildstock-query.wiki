@@ -4,7 +4,7 @@ If you haven't already, please [setup your AWS credentials](https://github.com/N
 
 # Get started
 
-To get started, import the BuildStockQuery class and initialize a run object. 
+To get started, import the BuildStockQuery class and initialize a run object. If you are trying to connect to a ComStock run or to a published dataset in OEDI, see the [notes](https://github.com/NREL/buildstock-query/wiki/Getting-Started#note-about-connecting-to-published-dataset) below.
 
 ```python
 from buildstock_query import BuildStockQuery
