@@ -75,7 +75,7 @@ sum: Sum of the first three columns.
 applied %: Success / Sum * 100 %.
 no-chng : Number of successful simulation that didn't have any change in values for any enduses.
 bad-chng: Number of successful simulation that had bad changes. It's considered a bad change if none of the fuel has any reduction in energy consumption, and at least one fuel has an increase in energy consumption.
-ok-chng: |set(success) - set(no-chng) - set(bad-chng)| i.e. count of successful simulation that are neither no-chng nor bad-chng.
+ok-chng:| Count of successful simulation that are neither no-chng nor bad-chng.
 true-bad-chng: Count of only those bad changes in which neither of the umnet cooling/heating hours decreased. In other words, the increase in energy consumption in one of the fuel type (often electricity - for electrification upgrades) didn't result in improvement of cooling/heating umnet hours.
 true-ok-chng: Adjustment of ok-chng after using true-bad-chng instead of bad-chng
 null: Included for testing/integrity-checking purpose. It refers to number of buildings that are
