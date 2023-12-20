@@ -88,8 +88,8 @@ By default, BuildStockQuery expects the Athena database/tables structure to be o
 my_run = BuildStockQuery(workgroup=...,
                          db_name=...,
                          table_name=...,
-                         buildstock_type='comstock',
-                         db_schema='comstock_oedi',
+                         buildstock_type='resstock',
+                         db_schema='resstock_oedi',
                         )
 ```
 
