@@ -35,6 +35,10 @@ If you want to contribute back to the repo, and maybe fix bugs / add functions a
 
 `git checkout -b new_branch`
 
+or alternatively, checkout to an existing branch to use its feature (for example reviewing a PR)
+
+`git checkout existing_branch`
+
 3. Create a python environment
 
 `conda create -n bsq_env python=3.10`
